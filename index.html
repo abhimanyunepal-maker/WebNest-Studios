@@ -1,0 +1,642 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Webnest Studio | Build Your Digital Presence</title>
+
+<meta name="description" content="Webnest Studio creates modern and professional websites for businesses. Contact us today.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --black: #080808;
+    --white: #ffffff;
+    --gray: #777777;
+    --light: #f5f5f5;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: white;
+    color: var(--black);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: #999999;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    font-size: 14px;
+    color: #555555;
+}
+
+.nav-links a:hover {
+    color: black;
+}
+
+.nav-btn {
+    background: black;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #444444;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(180deg, #ffffff, #f6f6f6);
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 110px 0;
+    animation: fadeUp 1s ease;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #dddddd;
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(44px, 8vw, 82px);
+    line-height: 1.05;
+    letter-spacing: -5px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #888888;
+}
+
+.hero p {
+    max-width: 620px;
+    margin: 25px auto 35px;
+    color: #777777;
+    font-size: 16px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 16px 28px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #444444;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    display: inline-block;
+    border: 1px solid #cccccc;
+    padding: 15px 27px;
+    border-radius: 5px;
+    margin-left: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 100px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    letter-spacing: -2px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #777777;
+    font-size: 15px;
+}
+
+/* ABOUT */
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* SERVICES */
+
+.services {
+    background: #f5f5f5;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid #eeeeee;
+    padding: 35px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #999999;
+}
+
+.service-icon {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #777777;
+    font-size: 14px;
+}
+
+/* WHY US */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    text-align: center;
+}
+
+.why-item h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.why-item p {
+    color: #777777;
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 850px;
+    margin: auto;
+}
+
+.contact .section-heading h2 {
+    font-size: clamp(45px, 8vw, 75px);
+    letter-spacing: -4px;
+    line-height: 1.1;
+}
+
+.contact .section-heading p {
+    color: #aaaaaa;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 18px 32px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #dddddd;
+    transform: translateY(-4px);
+}
+
+.email-btn {
+    display: inline-block;
+    border: 1px solid #777777;
+    color: white;
+    padding: 17px 32px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.email-btn:hover {
+    background: white;
+    color: black;
+}
+
+.email-address {
+    margin-top: 30px;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.email-address a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    background: black;
+    border-top: 1px solid #333333;
+    padding: 30px 0;
+    color: #aaaaaa;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-btn {
+        padding: 10px 14px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .service-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 75px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact .section-heading h2 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .secondary-btn {
+        margin: 12px 0 0;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<div class="container">
+<nav>
+
+<a href="#home" class="logo">webnest<span>.</span></a>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<a href="#contact" class="nav-btn">Let's Talk ↗</a>
+
+</nav>
+</div>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+<div class="container">
+
+<div class="hero-content">
+
+<div class="tag">INDEPENDENT DIGITAL STUDIO</div>
+
+<h1>
+Ideas into<br>
+<span>Digital Experiences.</span>
+</h1>
+
+<p>
+We design and develop modern websites that help
+businesses establish their online presence and grow
+with confidence.
+</p>
+
+<a href="#contact" class="primary-btn">
+Start a Project ↗
+</a>
+
+<a href="#services" class="secondary-btn">
+Explore Services
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+<div class="section-heading">
+<h2>About Webnest</h2>
+<p>Creativity meets technology.</p>
+</div>
+
+<div class="about-content">
+<p>
+Webnest Studio is a digital creative studio focused
+on building modern, beautiful and functional websites.
+We turn ideas into digital experiences and help
+businesses establish a professional online presence.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+<div class="container">
+
+<div class="section-heading">
+<h2>Our Services</h2>
+<p>Digital solutions designed for your business.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-icon">◈</div>
+<h3>Website Development</h3>
+<p>
+Modern and responsive websites built
+to represent your business online.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">✳</div>
+<h3>UI/UX Design</h3>
+<p>
+Clean, modern and user-friendly designs
+that create better digital experiences.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">↗</div>
+<h3>Business Websites</h3>
+<p>
+Professional websites that help businesses
+connect with customers and build trust.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section>
+<div class="container">
+
+<div class="section-heading">
+<h2>Why Choose Us?</h2>
+<p>We care about every detail.</p>
+</div>
+
+<div class="why-grid">
+
+<div class="why-item">
+<h3>01. Modern Design</h3>
+<p>Minimal and professional designs that make an impression.</p>
+</div>
+
+<div class="why-item">
+<h3>02. Responsive Layout</h3>
+<p>Websites designed to work across different screen sizes.</p>
+</div>
+
+<div class="why-item">
+<h3>03. Client Focused</h3>
+<p>Your vision and goals are at the center of every project.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="contact-box">
+
+<div class="section-heading">
+
+<h2>CONTACT US.</h2>
+
+<p>
+Have a business or an idea that needs a website?
+We would love to hear from you.
+</p>
+
+</div>
+
+<div class="contact-buttons">
+
+<!-- WHATSAPP DIRECT CHAT -->
+
+<a
+href="https://wa.me/9779765143793?text=Hello%20Webnest%20Studio!%20I%20am%20interested%20in%20your%20services."
+target="_blank"
+rel="noopener noreferrer"
+class="whatsapp-btn">
+
+✆ CONTACT US ON WHATSAPP ↗
+
+</a>
+
+<!-- EMAIL BUTTON -->
+
+<a
+href="mailto:abhimanyunepal235@gmail.com?subject=Website%20Inquiry%20-%20Webnest%20Studio"
+class="email-btn">
+
+✉ EMAIL US ↗
+
+</a>
+
+</div>
+
+<div class="email-address">
+
+Or email us directly:
+
+<br><br>
+
+<a href="mailto:abhimanyunepal235@gmail.com">
+abhimanyunepal235@gmail.com
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<p>© 2026 Webnest Studio. All rights reserved.</p>
+
+<p>Designed with purpose. Built with creativity.</p>
+
+</div>
+</footer>
+
+</body>
+</html>
