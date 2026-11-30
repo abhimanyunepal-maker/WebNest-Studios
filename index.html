@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Webnest Studio | Build Your Digital Presence</title>
-
+<link rel="icon" type="image/jpeg" href="webnestlogo.jpg">
 <meta name="description" content="Webnest Studio creates modern and professional websites for businesses. Contact us today.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,15 +66,19 @@ nav {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     font-size: 28px;
     font-weight: 800;
     letter-spacing: -1.5px;
 }
 
-.logo span {
-    color: #999999;
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
 }
-
 .nav-links {
     display: flex;
     gap: 30px;
@@ -423,7 +427,10 @@ footer {
 <div class="container">
 <nav>
 
-<a href="#home" class="logo">webnest<span>.</span></a>
+<a href="#home" class="logo">
+    <img src="webnestlogo.jpg" alt="Webnest Studio Logo">
+    webnest<span>.</span>
+</a>
 
 <ul class="nav-links">
 <li><a href="#home">Home</a></li>
